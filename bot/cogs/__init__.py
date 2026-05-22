@@ -1,0 +1,1 @@
+"""Bot cogs (events, verification)."""
